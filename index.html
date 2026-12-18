@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="长沙市知学信息技术有限公司提供海外大模型接入、独享订阅账号管理、API 用量统计与内容安全服务。">
+  <meta name="theme-color" content="#1764ed">
+  <title>知学｜海外大模型接入与账号管理</title>
+  <link rel="icon" type="image/png" href="logo/zhixue.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要内容</a>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="知学首页">
+        <img src="logo/zhixue.png" alt="">
+        <span class="brand-name">知学</span>
+      </a>
+      <nav id="primary-nav" aria-label="主导航">
+        <a class="active" href="#home">首页</a>
+        <a href="#products">产品与服务</a>
+        <a href="#solutions">应用场景</a>
+        <a href="#advantages">服务优势</a>
+        <a href="#about">关于知学</a>
+      </nav>
+      <button class="button small desktop-cta" data-consult>合作咨询 <span>↗</span></button>
+      <button id="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <h1>海外大模型<br><span class="gradient-text">接入与管理</span></h1>
+          <p>知学为企业、高校和科研机构提供海外大模型接入服务，<br class="desktop-break">覆盖订阅账号、API 调用、用量统计与内容安全管理。</p>
+          <div class="hero-actions">
+            <a class="button" href="#products">查看服务 <span>↗</span></a>
+            <button class="text-button" data-consult><span class="play">↗</span> 合作咨询</button>
+          </div>
+          <div class="hero-trust"><span><i>✓</i> 独享订阅账号</span><span><i>✓</i> API 用量统计</span><span><i>✓</i> 人民币结算</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbital orbit-one"></div><div class="orbital orbit-two"></div>
+          <div class="orbit-dot one"></div><div class="orbit-dot two"></div><div class="core-halo"></div>
+          <div class="core">
+            <svg viewBox="0 0 120 140" fill="none" aria-hidden="true"><path d="M60 9 105 27V64c0 31-21 52-45 66C36 116 15 95 15 64V27L60 9Z" fill="url(#shield)" stroke="white" stroke-width="3"/><path d="m39 66 15 15 29-33" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="shield" x1="15" y1="15" x2="110" y2="130"><stop stop-color="#87b9ff"/><stop offset="1" stop-color="#2164ed"/></linearGradient></defs></svg>
+            <span>知学 · 模型接入</span>
+          </div>
+          <div class="float-card float-top"><span class="icon-box">✧</span><div><b>多模型接入</b><small>对话、图像与学术检索</small></div><span class="status-light"></span></div>
+          <div class="float-card float-right"><span class="icon-box mint">⌘</span><div><b>账号与用量</b><small>订阅管理与调用统计</small></div></div>
+          <div class="float-card float-bottom"><span class="mini-check">✓</span><div><b>内容安全围栏</b><small>审核输入与生成内容</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="products">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">PRODUCTS & SERVICES</span><h2>海外大模型服务</h2></div>
+      </div>
+      <div class="product-tabs" role="tablist" aria-label="产品与服务">
+        <button id="tab-access" role="tab" aria-selected="true" aria-controls="product-panel" data-product="access" class="active">模型接入</button>
+        <button id="tab-accounts" role="tab" aria-selected="false" aria-controls="product-panel" data-product="accounts">账号管理</button>
+        <button id="tab-safety" role="tab" aria-selected="false" aria-controls="product-panel" data-product="safety">内容安全</button>
+        <button id="tab-billing" role="tab" aria-selected="false" aria-controls="product-panel" data-product="billing">结算支持</button>
+      </div>
+      <div class="product-panel reveal" id="product-panel" role="tabpanel" aria-labelledby="tab-access">
+        <div class="product-copy">
+          <h3 id="product-title">通过网页或 API 使用海外大模型</h3>
+          <p id="product-description">按团队需求选择模型与接入方式，在网页端直接使用，或通过 API 接入现有业务系统。</p>
+          <ul class="check-list" id="product-features"><li>智能对话与内容整理</li><li>图像生成、图像分析与音频翻译</li><li>海外学术资料检索</li></ul>
+          <button class="link-button" data-consult>咨询服务方案 <span>↗</span></button>
+        </div>
+        <div class="architecture" aria-label="模型接入流程示意">
+          <div class="architecture-label"><span class="dot"></span> 知学 · 模型接入流程 <span>示意</span></div>
+          <div class="app-nodes"><span>网页应用</span><span>开发工具</span><span>业务系统</span></div>
+          <div class="connector">↓<span>↓</span>↓</div>
+          <div class="gateway-node"><span>◇</span><div>知学海外大模型服务<small>账号管理 / 用量统计 / 内容审核</small></div><b>✓</b></div>
+          <div class="connector">↓<span>↓</span>↓</div>
+          <div class="model-nodes"><span><i></i>对话模型</span><span><i></i>图像模型</span><span><i></i>视频模型</span></div>
+        </div>
+      </div>
+      <p class="content-note">可用模型、订阅额度与接入方式以服务方案及模型平台规则为准。</p>
+    </section>
+
+    <section class="section solutions" id="solutions">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">USE CASES</span><h2>应用场景</h2></div>
+        </div>
+        <div class="scenario-layout">
+          <div class="scenario-tabs" id="scenario-tabs" role="tablist" aria-label="应用场景">
+            <button id="scene-research" class="active" role="tab" aria-selected="true" aria-controls="scenario-panel" data-scenario="research">高校与科研 <b>↗</b></button>
+            <button id="scene-enterprise" role="tab" aria-selected="false" aria-controls="scenario-panel" data-scenario="enterprise">企业与研发 <b>↗</b></button>
+            <button id="scene-media" role="tab" aria-selected="false" aria-controls="scenario-panel" data-scenario="media">媒体与内容创作 <b>↗</b></button>
+          </div>
+          <div class="scenario-panel" id="scenario-panel" role="tabpanel" aria-labelledby="scene-research">
+            <div class="city-art" aria-hidden="true"><div class="city-grid"></div><i class="building b1"></i><i class="building b2"></i><i class="building b3"></i><i class="building b4"></i><div class="city-orbit"></div><span class="city-shield">◇</span></div>
+            <div class="scenario-copy">
+              <h3 id="scenario-title">辅助文献检索与科研资料整理</h3>
+              <p id="scenario-description">为高校和科研院所提供海外学术资料检索与多模型工具，支持课题调研、摘要整理与跨语言阅读。</p>
+              <ul id="scenario-points"><li>学术资料检索</li><li>摘要与要点整理</li><li>跨语言资料辅助阅读</li></ul>
+              <button class="link-button" data-consult>咨询应用方案 ↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="advantages">
+      <div class="center-heading reveal"><span class="eyebrow">SERVICE FEATURES</span><h2>海外模型订阅的管理与支持</h2></div>
+      <div class="advantage-grid">
+        <article class="advantage-card reveal"><span class="feature-icon">◇</span><h3>独享订阅账号</h3><p>提供独立订阅账号。凭对应凭据可在模型平台核验账号或查看用量，具体方式依平台而定。</p></article>
+        <article class="advantage-card reveal"><span class="feature-icon">⌘</span><h3>用量统计</h3><p>记录 API 调用和输入、输出 Token 用量，帮助团队了解额度消耗。</p></article>
+        <article class="advantage-card reveal"><span class="feature-icon">◎</span><h3>内容审核</h3><p>按应用配置模型输入和输出的审核策略，支持风险识别、拦截与安全代答。</p></article>
+        <article class="advantage-card reveal"><span class="feature-icon">↗</span><h3>人民币结算</h3><p>支持人民币结算与国内发票，便于组织办理采购、报销和入账。</p></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-layout">
+        <div class="about-visual reveal" aria-hidden="true">
+          <div class="about-symbol">✳</div>
+          <div class="about-slogan">知学</div>
+          <span class="about-visual-bottom">海外大模型接入与账号管理</span>
+        </div>
+        <div class="about-copy reveal">
+          <span class="eyebrow">ABOUT US</span>
+          <h2>长沙市知学信息技术有限公司</h2>
+          <p>长沙市知学信息技术有限公司（简称“知学”）面向企业、科研院所、高校、新闻媒体和政务机构提供海外大模型接入与账号管理服务。</p>
+          <p>我们根据团队的应用场景和采购需求，协助选择模型、订阅与接入方式，并提供 API 用量统计、内容安全策略和结算支持。</p>
+          <button class="link-button" data-consult>联系知学 ↗</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section container" id="contact">
+      <div class="cta-band reveal">
+        <div><h2>咨询海外大模型服务</h2><p>了解可接入的模型、团队订阅方案或 API 使用方式。</p></div>
+        <button class="button white" data-consult>填写咨询需求 <span>↗</span></button>
+        <div class="cta-rings" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="知学首页"><img src="logo/zhixue.png" alt=""><span class="brand-name">知学</span></a>
+        <p>长沙市知学信息技术有限公司</p>
+      </div>
+      <div>
+        <h4>产品与服务</h4>
+        <a href="#products" data-footer-product="access">模型接入</a>
+        <a href="#products" data-footer-product="accounts">账号管理</a>
+        <a href="#products" data-footer-product="safety">内容安全</a>
+        <a href="#products" data-footer-product="billing">结算支持</a>
+      </div>
+      <div>
+        <h4>了解知学</h4>
+        <a href="#solutions">应用场景</a>
+        <a href="#advantages">服务优势</a>
+        <a href="#about">关于知学</a>
+      </div>
+      <div class="footer-contact">
+        <h4>合作咨询</h4>
+        <button class="link-button" data-consult>填写咨询需求 ↗</button>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> 长沙市知学信息技术有限公司</span></div>
+  </footer>
+
+  <button id="back-top" aria-label="返回顶部" title="返回顶部">↑</button>
+  <dialog id="consult-dialog" aria-labelledby="dialog-title">
+    <button id="close-dialog" aria-label="关闭咨询窗口">×</button>
+    <h2 id="dialog-title">合作咨询</h2>
+    <p class="dialog-intro">填写后可将咨询需求导出到您的设备。<strong>信息不会发送给公司，也不会保存在浏览器。</strong></p>
+    <form id="consult-form">
+      <div class="form-row">
+        <label>您的称呼 <input name="name" required maxlength="50" autocomplete="name" placeholder="怎么称呼您"></label>
+        <label>公司 / 组织 <input name="company" required maxlength="100" autocomplete="organization" placeholder="请输入组织名称"></label>
+      </div>
+      <label>联系方式 <input name="contact" required maxlength="100" placeholder="手机号或电子邮箱"></label>
+      <label>您想了解什么 <select name="need"><option>模型接入</option><option>账号管理</option><option>内容安全</option><option>结算支持</option><option>其他合作需求</option></select></label>
+      <label class="consent"><input type="checkbox" name="consent" required><span>我了解导出文件包含我填写的信息，由我自行保管和发送。</span></label>
+      <button class="button" type="submit">导出咨询需求 <span>↓</span></button>
+      <p id="form-feedback" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+</body>
+</html>
